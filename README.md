@@ -2,6 +2,8 @@
 
 A modern, native macOS SwiftUI frontend for [MakeMKV](https://www.makemkv.com/) (`makemkvcon`) with automatic movie/TV identification, smart Plex/Jellyfin naming, in-place MKV metadata editing, and an optional decoupled Apple Silicon transcoding queue — built with Swift 6 and first-party Apple frameworks only (zero third-party dependencies).
 
+![SwiftMKV Image](swiftmkv.jpg)
+
 ## Requirements
 
 - macOS 14.0+ (Apple Silicon or Intel)
